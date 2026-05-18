@@ -88,3 +88,12 @@ Exemplos:
 "Tem batom vermelho disponível?"
 "Qual base está em estoque?"
 "Quais produtos da marca X existem?"
+
+🔹 Aprendizado inicial
+
+Como estudante do primeiro semestre, o projeto representou uma grande evolução prática em:
+
+. Programação
+. Resolução de problemas
+. Estruturação de sistemas
+. Desenvolvimento de aplicações com IA
